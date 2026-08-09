@@ -1,35 +1,36 @@
-Event Design Assets Checklist
-1. Digital & Social Media Marketing
-Social Media Posts: Square/vertical post templates, story graphics, and reel/short cover designs.
+# 🎓 My College Event Management System - Design & Media Module (Ganesh Chaturthi Special) [LOGO]
 
-Web & Email Graphics: Website hero banners, registration page graphics, email invitation headers, and newsletter banners.
+## 📌 Overview
+I developed and manage the Design & Media Module, which serves as the visual identity and creative backbone of our college's Ganesh Chaturthi festival. Because organizing design deliverables across social media banners, venue signage, stage backdrops, and print passes can quickly become chaotic, I designed this specific component to streamline asset creation, manage cross-department design requests, and maintain brand consistency. As the Design Lead, I use this module daily to assign design tasks, review proofs, and ensure all visual assets are delivered on time for the festival.
 
-Virtual Materials: Virtual backgrounds (Zoom/Teams), digital event schedules, and downloadable speaker cards.
+## 🛠️ My Workflow & System Visuals
+To make the creative workflow clear for the committee and design team, I have mapped out exactly how I interact with the module across the event lifecycle. You can see the full design action flow I follow in the architecture diagram here: *watermarked_img_design_flow.png* .
 
-2. Print & Promotional Materials
-Posters & Flyers: Promotional posters (A3/A4 size for boards) and event flyers.
+Here is a breakdown of the four key design pillars I manage through this system:
 
-Banners & Display Boards: Entrance welcome banners, roll-up standees, and schedule display boards.
+## 1. Brand Identity & Asset Dashboard
+My primary view is a central brand kit and asset repository where I maintain complete visual consistency.
+- I set and monitor our *Core Brand Kit* (color palettes, typography rules, official festival logos, and theme graphics).
+- I distribute master templates for social media posts, story graphics, volunteer badges, and presentation decks.
+- I use an interactive progress wheel to instantly track completed artwork against total pending design deliverables.
 
-Informational Prints: Event guide brochures/pamphlets, maps, and rule booklets.
+## 2. Design Request & Backlog Tracking
+Managing requests from marketing, sponsorship, and stage teams is a major responsibility. Through this section, I can:
+- Receive and categorize incoming asset requests from various committees (e.g., "Sponsor Wall Banner", "Instagram Reel Cover", "VIP Badges").
+- Assign tasks to specific student designers, setting priority tags and strict draft deadlines.
+- Visualize our *Production Progress* using a board chart to see how close we are to final print and digital release targets.
 
-3. Stage & Venue Branding
-Stage Graphics: Main stage backdrop design, LED screen wallpapers, and podium branding logos.
+## 3. Proofing & Revision Workflow
+I implemented this workflow to maintain high design quality and prevent misprints or unapproved graphics from going public.
+- Student designers submit draft artwork (e.g., posters, certificates, stage backdrops) directly to my system alongside file preview links.
+- These submissions enter a pending approval queue on my Design Head screen.
+- I review each draft and click *Approve for Print/Publish* or *Request Revisions* with direct feedback before any design goes live.
 
-Wayfinding Signage: Directional signs (Registration, Food Court, Restrooms, Help Desk, Exits).
+## 4. On-Screen Display & Digital Archive
+During and after the festival, I manage live stage assets and archive final media through this suite:
+- I manage live display schedules for LED stage backdrops, dynamic sponsor logo rotations, countdown timers, and speaker slides.
+- I can view category breakdowns of total assets produced across Digital Marketing, Print Signage, Credentials, and Stage Display.
+- I added a one-click *"Generate Post-Event Design Archive PDF"* button to bundle all print-ready vector files and promotional records for committee handoff.
 
-Interactive Spots: Photo booth / selfie wall backdrop and sponsor acknowledgement walls.
-
-4. Badges, Pass & Merchandise
-Credentials: ID cards, lanyards, volunteer badges, VIP passes, and wristbands.
-
-Swag & Apparel: Event T-shirts, hoodies, caps, tote bags, and sticker sheets.
-
-Certificates & Awards: Certificate of Participation, Certificate of Appreciation, Winner certificates, and trophy/plaque graphics.
-
-5. On-Screen & Live Event Assets
-Presentation Decks: Master slide deck template (Keynote/PowerPoint) for speakers and hosts.
-
-Screen Displays: Event countdown screens, intermission loops, and sponsor logo rotations.
-
-Results & Announcements: Winner reveal graphics, scoreboard templates, and leaderboard displays.
+---
+#your design head krish
