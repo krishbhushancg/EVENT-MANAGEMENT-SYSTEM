@@ -1,4 +1,4 @@
-![logo](https://chatgpt.com/backend-api/estuary/content?id=file_00000000e528820780399568ad5a158f&ts=496194&p=fs&cid=1&sig=264c3731e02fe7a6669657916ef71dcdb08d372a217678d8eddc98f44ba4c817&v=0)
+![logo](<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/37e0e64d-8c59-4d7f-bd67-d782ab7d8572" />)
 
 # 🍛 Ganesh Chaturthi College Fest 2026 | Catering Committee
 
