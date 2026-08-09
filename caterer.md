@@ -1,5 +1,3 @@
-![logo](<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/37e0e64d-8c59-4d7f-bd67-d782ab7d8572" />)
-
 # 🍛 Ganesh Chaturthi College Fest 2026 | Catering Committee
 
 Welcome to the official repository for the **Catering and Food Management Committee** for the upcoming Ganesh Chaturthi College Festival! This project tracks our inventory, vendor management, and prasad distribution schedules.
